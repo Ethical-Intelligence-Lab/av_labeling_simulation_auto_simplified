@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/av_labeling_simulation_auto_simplified/static/css/main.fdbcbbd2.css",
+    "main.js": "/av_labeling_simulation_auto_simplified/static/js/main.36d7aefd.js",
+    "index.html": "/av_labeling_simulation_auto_simplified/index.html",
+    "main.fdbcbbd2.css.map": "/av_labeling_simulation_auto_simplified/static/css/main.fdbcbbd2.css.map",
+    "main.36d7aefd.js.map": "/av_labeling_simulation_auto_simplified/static/js/main.36d7aefd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fdbcbbd2.css",
+    "static/js/main.36d7aefd.js"
+  ]
+}
