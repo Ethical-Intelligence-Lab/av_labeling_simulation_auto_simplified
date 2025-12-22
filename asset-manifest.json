@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/av_labeling_simulation_auto_simplified/static/css/main.fdbcbbd2.css",
-    "main.js": "/av_labeling_simulation_auto_simplified/static/js/main.c5e75742.js",
+    "main.js": "/av_labeling_simulation_auto_simplified/static/js/main.120dd91e.js",
     "index.html": "/av_labeling_simulation_auto_simplified/index.html",
     "main.fdbcbbd2.css.map": "/av_labeling_simulation_auto_simplified/static/css/main.fdbcbbd2.css.map",
-    "main.c5e75742.js.map": "/av_labeling_simulation_auto_simplified/static/js/main.c5e75742.js.map"
+    "main.120dd91e.js.map": "/av_labeling_simulation_auto_simplified/static/js/main.120dd91e.js.map"
   },
   "entrypoints": [
     "static/css/main.fdbcbbd2.css",
-    "static/js/main.c5e75742.js"
+    "static/js/main.120dd91e.js"
   ]
 }
